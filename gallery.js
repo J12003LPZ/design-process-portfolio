@@ -11,7 +11,7 @@ document.querySelectorAll('[data-lightbox]').forEach((link) => {
     const stage = link.closest('figure').querySelector('.stage').textContent;
     image.src = link.href;
     image.alt = link.querySelector('img').alt;
-    caption.textContent = project + ' · ' + stage;
+    caption.textContent = link.dataset.caption || project + ' · ' + stage;
     viewer.showModal();
     close.focus();
   });
