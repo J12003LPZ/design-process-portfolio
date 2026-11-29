@@ -8,10 +8,11 @@ document.querySelectorAll('[data-lightbox]').forEach((link) => {
     if (!viewer.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     const project = link.closest('article').querySelector('h3').textContent;
-    const stage = link.closest('figure').querySelector('.stage').textContent;
+    const stage = link.closest('figure')?.querySelector('.stage')?.textContent;
+    const label = link.dataset.caption || project + ' · ' + stage;
     image.src = link.href;
-    image.alt = link.querySelector('img').alt;
-    caption.textContent = link.dataset.caption || project + ' · ' + stage;
+    image.alt = link.querySelector('img')?.alt || label;
+    caption.textContent = label;
     viewer.showModal();
     close.focus();
   });

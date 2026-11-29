@@ -15,12 +15,12 @@
 <main id="top">
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-layout">
-    <div class="hero-copy"><p class="eyebrow">Leonardo Lopez <span></span> Web design &amp; development</p><h1 id="hero-title">From wireframes<br>to <em>final designs.</em></h1><p class="intro">Seven projects, each shown as a layout study and a screenshot of the live interface.</p><a class="jump" href="#work">Explore the work <span aria-hidden="true">↓</span></a></div>
+    <div class="hero-copy"><p class="eyebrow">Leonardo Lopez <span></span> Web design &amp; development</p><h1 id="hero-title">From wireframes<br>to <em>final designs.</em></h1><p class="intro">Seven projects with four wireframes each, plus screenshots and links to the live designs.</p><a class="jump" href="#work">Explore the work <span aria-hidden="true">↓</span></a></div>
     <aside class="project-index" id="index" aria-labelledby="index-title"><h2 class="eyebrow" id="index-title">Project index</h2><ol><li><a href="#nyc"><span>01</span>NYC Always Iconic<span aria-hidden="true">↘</span></a></li><li><a href="#casa"><span>02</span>Casa Raíz<span aria-hidden="true">↘</span></a></li><li><a href="#kestra"><span>03</span>Kestra Axis RS<span aria-hidden="true">↘</span></a></li><li><a href="#leonardo"><span>04</span>Leonardo Lopez<span aria-hidden="true">↘</span></a></li><li><a href="#cyto"><span>05</span>Cyto View<span aria-hidden="true">↘</span></a></li><li><a href="#singularity"><span>06</span>Singularity<span aria-hidden="true">↘</span></a></li><li><a href="#voidclean"><span>07</span>VoidClean<span aria-hidden="true">↘</span></a></li></ol></aside>
   </div>
 </section>
 <section class="wrap work" id="work" aria-labelledby="work-title">
-  <div class="work-intro"><h2 id="work-title">Selected work</h2><p>The wireframes were reconstructed from the deployed sites for this portfolio. Each screenshot shows a live design at a desktop viewport.</p></div>
+  <div class="work-intro"><h2 id="work-title">Selected work</h2><p>The wireframes were reconstructed from the deployed sites for this portfolio. Each case study starts with the main screen, followed by three additional screens or states.</p></div>
 <article class="project" id="nyc" style="--project-accent:#e9ae3a">
       <header class="project-head">
         <div><p class="eyebrow project-type"><span>01</span>Tourism experience</p><h3>NYC Always Iconic</h3></div>
@@ -34,10 +34,28 @@
       <a class="visual" href="assets/nyc-final.webp" data-lightbox><img src="assets/nyc-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="New York City title and trip-planning controls over Brooklyn Bridge footage"></a>
     </figure></div>
       <div class="design-note"><h4>A city guide built around a journey.</h4><p>A full-width hero introduces New York, with trip-planning shortcuts along its lower edge. The live site uses moving footage and scroll-led landmark chapters to give the guide the pace of a trip through the city.</p></div>
-    <section class="detail" id="nyc-detail" aria-labelledby="nyc-detail-title">
-      <div class="detail-head"><div><h4 id="nyc-detail-title">Must-see New York</h4><p>A landmark grid gives visitors a quick way to compare destinations, neighborhoods, and suggested visit times.</p></div><a href="https://nyc-always-iconic.vercel.app/#must-see">View section ↗</a></div>
-      <div class="comparison"><figure><figcaption><span class="stage">Reconstructed wireframe</span><span class="enlarge">Open image ↗</span></figcaption><a class="visual" href="assets/nyc-detail-wire.webp" data-lightbox data-caption="Must-see New York · Reconstructed wireframe"><img src="assets/nyc-detail-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Must-see New York — reconstructed wireframe"></a></figure><figure><figcaption><span class="stage">Live design</span><span class="enlarge">Open image ↗</span></figcaption><a class="visual" href="assets/nyc-detail-final.webp" data-lightbox data-caption="Must-see New York · Live design"><img src="assets/nyc-detail-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Must-see New York — live design"></a></figure></div>
-      </section>
+    <section class="screen-studies" aria-labelledby="nyc-studies">
+    <h4 id="nyc-studies">Additional wireframes</h4>
+    <div class="wireframe-grid"><div class="wireframe-card" id="nyc-detail">
+      <a class="visual" href="assets/nyc-detail-wire.webp" data-lightbox data-caption="Must-see New York · Reconstructed wireframe">
+        <img src="assets/nyc-detail-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Must-see New York wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Must-see New York</h5><p>Landmark cards organize destinations by neighborhood and suggested time to visit.</p>
+      <div class="wireframe-actions"><a href="https://nyc-always-iconic.vercel.app/#must-see">Live view ↗</a><a href="assets/nyc-detail-final.webp" data-lightbox data-caption="Must-see New York · Live design">Screenshot ↗</a></div></div>
+    </div><div class="wireframe-card" id="nyc-chapter">
+      <a class="visual" href="assets/nyc-chapter-wire.webp" data-lightbox data-caption="Brooklyn Bridge chapter · Reconstructed wireframe">
+        <img src="assets/nyc-chapter-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Brooklyn Bridge chapter wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Brooklyn Bridge chapter</h5><p>A destination chapter layers the location, visit tips, and next action over bridge footage.</p>
+      <div class="wireframe-actions"><a href="https://nyc-always-iconic.vercel.app/#brooklyn">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="nyc-trip-planner">
+      <a class="visual" href="assets/nyc-trip-planner-wire.webp" data-lightbox data-caption="Trip planning · Reconstructed wireframe">
+        <img src="assets/nyc-trip-planner-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Trip planning wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Trip planning</h5><p>A call to action leads into itinerary, local experience, and skyline guide cards.</p>
+      <div class="wireframe-actions"><a href="https://nyc-always-iconic.vercel.app/#plan">Live view ↗</a></div></div>
+    </div></div>
+    </section>
     </article>
 <article class="project" id="casa" style="--project-accent:#c65338">
       <header class="project-head">
@@ -52,10 +70,28 @@
       <a class="visual" href="assets/casa-final.webp" data-lightbox><img src="assets/casa-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Casa Raíz restaurant introduction beside a close-up photograph of a plated dish"></a>
     </figure></div>
       <div class="design-note"><h4>A place at the table.</h4><p>A split layout puts the restaurant’s introduction and reservation action beside a large food image. The final design carries that emphasis into a swipeable menu and pairs English and Spanish navigation with a clear path to reserve.</p></div>
-    <section class="detail" id="casa-detail" aria-labelledby="casa-detail-title">
-      <div class="detail-head"><div><h4 id="casa-detail-title">House menu</h4><p>The introduction stays on the left while dishes are grouped by category, with descriptions and prices aligned for scanning.</p></div><a href="https://casa-raiz-kappa.vercel.app/#menu">View section ↗</a></div>
-      <div class="comparison"><figure><figcaption><span class="stage">Reconstructed wireframe</span><span class="enlarge">Open image ↗</span></figcaption><a class="visual" href="assets/casa-detail-wire.webp" data-lightbox data-caption="House menu · Reconstructed wireframe"><img src="assets/casa-detail-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="House menu — reconstructed wireframe"></a></figure><figure><figcaption><span class="stage">Live design</span><span class="enlarge">Open image ↗</span></figcaption><a class="visual" href="assets/casa-detail-final.webp" data-lightbox data-caption="House menu · Live design"><img src="assets/casa-detail-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="House menu — live design"></a></figure></div>
-      </section>
+    <section class="screen-studies" aria-labelledby="casa-studies">
+    <h4 id="casa-studies">Additional wireframes</h4>
+    <div class="wireframe-grid"><div class="wireframe-card" id="casa-detail">
+      <a class="visual" href="assets/casa-detail-wire.webp" data-lightbox data-caption="House menu · Reconstructed wireframe">
+        <img src="assets/casa-detail-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="House menu wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>House menu</h5><p>A menu groups dishes by category and keeps prices aligned for scanning.</p>
+      <div class="wireframe-actions"><a href="https://casa-raiz-kappa.vercel.app/#menu">Live view ↗</a><a href="assets/casa-detail-final.webp" data-lightbox data-caption="House menu · Live design">Screenshot ↗</a></div></div>
+    </div><div class="wireframe-card" id="casa-dish-carousel">
+      <a class="visual" href="assets/casa-dish-carousel-wire.webp" data-lightbox data-caption="Featured dish carousel · Reconstructed wireframe">
+        <img src="assets/casa-dish-carousel-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Featured dish carousel wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Featured dish carousel</h5><p>The stacked cards show the current dish and offer buttons and a swipe gesture to browse.</p>
+      <div class="wireframe-actions"><a href="https://casa-raiz-kappa.vercel.app/#dishes">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="casa-reservation">
+      <a class="visual" href="assets/casa-reservation-wire.webp" data-lightbox data-caption="Table reservation · Reconstructed wireframe">
+        <img src="assets/casa-reservation-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Table reservation wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Table reservation</h5><p>Date, time, and party size sit in one row above the table-search action.</p>
+      <div class="wireframe-actions"><a href="https://casa-raiz-kappa.vercel.app/#reservations">Live view ↗</a></div></div>
+    </div></div>
+    </section>
     </article>
 <article class="project" id="kestra" style="--project-accent:#777d71">
       <header class="project-head">
@@ -70,10 +106,28 @@
       <a class="visual" href="assets/kestra-final.webp" data-lightbox><img src="assets/kestra-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Kestra electric bike concept with a rider photograph, reservation controls and four key specifications"></a>
     </figure></div>
       <div class="design-note"><h4>The product and the specs in one glance.</h4><p>The hero balances a short pitch and key specifications with a large product visual. The final site layers in a range section, a comparison table, and reservation and test-ride actions for the electric-bike concept.</p></div>
-    <section class="detail" id="kestra-detail" aria-labelledby="kestra-detail-title">
-      <div class="detail-head"><div><h4 id="kestra-detail-title">Full specifications</h4><p>Two columns group the technical details into powertrain, chassis, electronics, and fit so readers can find a spec quickly.</p></div><a href="https://kestra-vert.vercel.app/#specs">View section ↗</a></div>
-      <div class="comparison"><figure><figcaption><span class="stage">Reconstructed wireframe</span><span class="enlarge">Open image ↗</span></figcaption><a class="visual" href="assets/kestra-detail-wire.webp" data-lightbox data-caption="Full specifications · Reconstructed wireframe"><img src="assets/kestra-detail-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Full specifications — reconstructed wireframe"></a></figure><figure><figcaption><span class="stage">Live design</span><span class="enlarge">Open image ↗</span></figcaption><a class="visual" href="assets/kestra-detail-final.webp" data-lightbox data-caption="Full specifications · Live design"><img src="assets/kestra-detail-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Full specifications — live design"></a></figure></div>
-      </section>
+    <section class="screen-studies" aria-labelledby="kestra-studies">
+    <h4 id="kestra-studies">Additional wireframes</h4>
+    <div class="wireframe-grid"><div class="wireframe-card" id="kestra-detail">
+      <a class="visual" href="assets/kestra-detail-wire.webp" data-lightbox data-caption="Full specifications · Reconstructed wireframe">
+        <img src="assets/kestra-detail-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Full specifications wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Full specifications</h5><p>Grouped specifications make it easier to scan the powertrain, chassis, electronics, and fit.</p>
+      <div class="wireframe-actions"><a href="https://kestra-vert.vercel.app/#specs">Live view ↗</a><a href="assets/kestra-detail-final.webp" data-lightbox data-caption="Full specifications · Live design">Screenshot ↗</a></div></div>
+    </div><div class="wireframe-card" id="kestra-range">
+      <a class="visual" href="assets/kestra-range-wire.webp" data-lightbox data-caption="Range by assist mode · Reconstructed wireframe">
+        <img src="assets/kestra-range-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Range by assist mode wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Range by assist mode</h5><p>A product image sits beside three range bars and a row of supporting metrics.</p>
+      <div class="wireframe-actions"><a href="https://kestra-vert.vercel.app/#range">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="kestra-colorways">
+      <a class="visual" href="assets/kestra-colorways-wire.webp" data-lightbox data-caption="Colorway selector · Reconstructed wireframe">
+        <img src="assets/kestra-colorways-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Colorway selector wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Colorway selector</h5><p>A large concept image updates alongside a description and three finish choices.</p>
+      <div class="wireframe-actions"><a href="https://kestra-vert.vercel.app/#colors">Live view ↗</a></div></div>
+    </div></div>
+    </section>
     </article>
 <article class="project" id="leonardo" style="--project-accent:#99ac38">
       <header class="project-head">
@@ -88,6 +142,28 @@
       <a class="visual" href="assets/leonardo-final.webp" data-lightbox><img src="assets/leonardo-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Leonardo Lopez developer portfolio with ivory type, a retro computer visual and lime project link"></a>
     </figure></div>
       <div class="design-note"><h4>A direct path from introduction to work.</h4><p>A two-column hero balances a short introduction with a visual and a few credibility signals. The shipped portfolio uses a retro computer image, high-contrast type, and a prominent project link that takes visitors straight to the work.</p></div>
+    <section class="screen-studies" aria-labelledby="leonardo-studies">
+    <h4 id="leonardo-studies">Additional wireframes</h4>
+    <div class="wireframe-grid"><div class="wireframe-card" id="leonardo-experience">
+      <a class="visual" href="assets/leonardo-experience-wire.webp" data-lightbox data-caption="Experience and impact · Reconstructed wireframe">
+        <img src="assets/leonardo-experience-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Experience and impact wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Experience and impact</h5><p>The experience section moves from the role to a measurable platform outcome.</p>
+      <div class="wireframe-actions"><a href="https://portfolio-leonardo-flame.vercel.app/#experience">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="leonardo-project-browser">
+      <a class="visual" href="assets/leonardo-project-browser-wire.webp" data-lightbox data-caption="Project and case study browser · Reconstructed wireframe">
+        <img src="assets/leonardo-project-browser-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Project and case study browser wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Project and case study browser</h5><p>Selecting a project in the left column changes the preview and engineering notes on the right.</p>
+      <div class="wireframe-actions"><a href="https://portfolio-leonardo-flame.vercel.app/#projects">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="leonardo-contact-form">
+      <a class="visual" href="assets/leonardo-contact-form-wire.webp" data-lightbox data-caption="Contact form · Reconstructed wireframe">
+        <img src="assets/leonardo-contact-form-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Contact form wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Contact form</h5><p>Direct contact links sit beside the name, email, company, and message fields.</p>
+      <div class="wireframe-actions"><a href="https://portfolio-leonardo-flame.vercel.app/#contact">Live view ↗</a></div></div>
+    </div></div>
+    </section>
     </article>
 <article class="project" id="cyto" style="--project-accent:#738ebf">
       <header class="project-head">
@@ -102,6 +178,28 @@
       <a class="visual" href="assets/cyto-final.webp" data-lightbox><img src="assets/cyto-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Bacterial Atlas showing a golden three-dimensional Staphylococcus aureus model and surrounding information panels"></a>
     </figure></div>
       <div class="design-note"><h4>Keep the specimen at the center.</h4><p>A large viewer sits between information panels, with specimen controls placed around it. The Bacterial Atlas uses a dark canvas and a thumbnail strip so readers can switch models while keeping the current specimen and its context in view.</p></div>
+    <section class="screen-studies" aria-labelledby="cyto-studies">
+    <h4 id="cyto-studies">Additional wireframes</h4>
+    <div class="wireframe-grid"><div class="wireframe-card" id="cyto-ecoli-viewer">
+      <a class="visual" href="assets/cyto-ecoli-viewer-wire.webp" data-lightbox data-caption="E. coli / model view · Reconstructed wireframe">
+        <img src="assets/cyto-ecoli-viewer-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="E. coli / model view wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>E. coli / model view</h5><p>The specimen changes in the 3D viewer while its profile panels stay in fixed positions.</p>
+      <div class="wireframe-actions"><a href="https://cyto-view.vercel.app/?org=ecoli">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="cyto-hp-profile">
+      <a class="visual" href="assets/cyto-hp-profile-wire.webp" data-lightbox data-caption="H. pylori / species profile · Reconstructed wireframe">
+        <img src="assets/cyto-hp-profile-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="H. pylori / species profile wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>H. pylori / species profile</h5><p>This selection study highlights the taxonomy and quick facts next to the 3D model.</p>
+      <div class="wireframe-actions"><a href="https://cyto-view.vercel.app/?org=hp">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="cyto-cyano-selector">
+      <a class="visual" href="assets/cyto-cyano-selector-wire.webp" data-lightbox data-caption="Cyanobacteria / specimen selection · Reconstructed wireframe">
+        <img src="assets/cyto-cyano-selector-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Cyanobacteria / specimen selection wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Cyanobacteria / specimen selection</h5><p>The highlighted thumbnail shows which specimen is active in the persistent selector.</p>
+      <div class="wireframe-actions"><a href="https://cyto-view.vercel.app/?org=cyano">Live view ↗</a></div></div>
+    </div></div>
+    </section>
     </article>
 <article class="project" id="singularity" style="--project-accent:#d77643">
       <header class="project-head">
@@ -116,6 +214,28 @@
       <a class="visual" href="assets/singularity-final.webp" data-lightbox><img src="assets/singularity-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="A luminous black hole simulation behind the Event Horizon headline"></a>
     </figure></div>
       <div class="design-note"><h4>The simulation is the first thing you see.</h4><p>The opening screen gives the canvas most of the space and places the headline and actions at its edges. The live interface lets the visitor orbit the black hole and then scroll into the accompanying field guide.</p></div>
+    <section class="screen-studies" aria-labelledby="singularity-studies">
+    <h4 id="singularity-studies">Additional wireframes</h4>
+    <div class="wireframe-grid"><div class="wireframe-card" id="singularity-overview">
+      <a class="visual" href="assets/singularity-overview-wire.webp" data-lightbox data-caption="Black hole overview · Reconstructed wireframe">
+        <img src="assets/singularity-overview-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Black hole overview wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Black hole overview</h5><p>Three cards introduce the event horizon, accretion disk, and gravitational lensing.</p>
+      <div class="wireframe-actions"><a href="https://singularity-rose.vercel.app/#overview">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="singularity-gravity-well">
+      <a class="visual" href="assets/singularity-gravity-well-wire.webp" data-lightbox data-caption="Gravity well field guide · Reconstructed wireframe">
+        <img src="assets/singularity-gravity-well-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Gravity well field guide wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Gravity well field guide</h5><p>A progress panel names the current region while the reader scrolls through the field notes.</p>
+      <div class="wireframe-actions"><a href="https://singularity-rose.vercel.app/#field-guide">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="singularity-physics">
+      <a class="visual" href="assets/singularity-physics-wire.webp" data-lightbox data-caption="Physics metrics · Reconstructed wireframe">
+        <img src="assets/singularity-physics-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Physics metrics wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Physics metrics</h5><p>Four labeled readouts give the key measurements a consistent structure.</p>
+      <div class="wireframe-actions"><a href="https://singularity-rose.vercel.app/#physics">Live view ↗</a></div></div>
+    </div></div>
+    </section>
     </article>
 <article class="project" id="voidclean" style="--project-accent:#ef7f39">
       <header class="project-head">
@@ -130,6 +250,28 @@
       <a class="visual" href="assets/voidclean-final.webp" data-lightbox><img src="assets/voidclean-final.webp" width="1600" height="782" loading="lazy" decoding="async" alt="VoidClean product landing page with orange download actions and a black hole illustration"></a>
     </figure></div>
       <div class="design-note"><h4>Make the cleanup workflow easy to picture.</h4><p>The hero groups the promise, download action, and platform list opposite a product visual. The finished landing page extends that black-hole motif into a three-step overview and a product interface preview.</p></div>
+    <section class="screen-studies" aria-labelledby="voidclean-studies">
+    <h4 id="voidclean-studies">Additional wireframes</h4>
+    <div class="wireframe-grid"><div class="wireframe-card" id="voidclean-dashboard">
+      <a class="visual" href="assets/voidclean-dashboard-wire.webp" data-lightbox data-caption="Scan results dashboard · Reconstructed wireframe">
+        <img src="assets/voidclean-dashboard-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Scan results dashboard wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Scan results dashboard</h5><p>The app preview separates categories, detected storage, and the review action.</p>
+      <div class="wireframe-actions"><a href="https://void-clean.vercel.app/#dashboard">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="voidclean-features">
+      <a class="visual" href="assets/voidclean-features-wire.webp" data-lightbox data-caption="Feature overview · Reconstructed wireframe">
+        <img src="assets/voidclean-features-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Feature overview wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Feature overview</h5><p>A grid separates the cleaning, review, privacy, scheduling, and device features.</p>
+      <div class="wireframe-actions"><a href="https://void-clean.vercel.app/#features">Live view ↗</a></div></div>
+    </div><div class="wireframe-card" id="voidclean-security-plans">
+      <a class="visual" href="assets/voidclean-security-plans-wire.webp" data-lightbox data-caption="Security and plan comparison · Reconstructed wireframe">
+        <img src="assets/voidclean-security-plans-wire.webp" width="1600" height="782" loading="lazy" decoding="async" alt="Security and plan comparison wireframe">
+      </a>
+      <div class="wireframe-copy"><h5>Security and plan comparison</h5><p>Safety claims sit above three tiers, each with a price, feature list, and action.</p>
+      <div class="wireframe-actions"><a href="https://void-clean.vercel.app/#security">Live view ↗</a></div></div>
+    </div></div>
+    </section>
     </article>
 </section>
 </main>
